@@ -85,7 +85,7 @@
     Target="ONLINE_MODE" 
     Default="true" 
     Mode="" 
-    Description="Set Online Modde" 
+    Description="Set Online Mode" 
     Type="Variable" 
     Display="always" 
     Required="false" 
