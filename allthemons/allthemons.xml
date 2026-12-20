@@ -13,7 +13,7 @@
   <Category>GameServers:</Category>
   <ExtraSearchTerms>minecraft allthemons atmons atm</ExtraSearchTerms>
   <TemplateURL>https://raw.githubusercontent.com/itsnotwebby/unraid-templates/master/allthemons/allthemons.xml</TemplateURL>
-  <Icon>https://media.forgecdn.net/avatars/thumbnails/1567/555/256/256/639016249214580144.png</Icon>
+  <Icon>https://raw.githubusercontent.com/itsnotwebby/unraid-templates/main/images/allthemons-icon.png</Icon>
 <Config 
     Name="Installed Location" 
     Target="/data" Default="/mnt/user/appdata/allthemons/" 
